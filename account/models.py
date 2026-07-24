@@ -1,11 +1,4 @@
 from django.db import models
-from django.contrib.auth.models import AbstractBaseUser
-from django.utils.text import slugify
-
-# Create your models here.
-
-
-from django.db import models
 from django.contrib.auth.models import AbstractUser
 from django.utils.text import slugify
 
@@ -24,3 +17,6 @@ class CustomUser(AbstractUser):
 
     def __str__(self):
         return self.username
+
+
+
